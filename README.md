@@ -457,27 +457,17 @@ Your support helps improve the project, motivates future development, and makes 
 
 # 👨‍💻 Author
 
-### **Ronit Raj**
+### 
+## 👨‍💻 Author
 
-<p>
-Passionate Computer Science Student focused on building practical AI-powered applications,
-modern web experiences, and open-source projects.
-</p>
+**Sumit**
 
-<p>
-<a href="https://github.com/Ronit049">
-<img src="https://img.shields.io/badge/GitHub-Ronit049-181717?style=for-the-badge&logo=github">
-</a>
+BCA (AI & DS) Student
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
-</a>
+Interested in Artificial Intelligence, Python,
+Machine Learning and building practical applications.
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail">
-</a>
-
-</p>
+---
 
 ---
 
