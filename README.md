@@ -457,17 +457,13 @@ Your support helps improve the project, motivates future development, and makes 
 
 # 👨‍💻 Author
 
-### 
-## 👨‍💻 Author
 
-**Sumit**
+**Sumit Prajapati**
 
 BCA (AI & DS) Student
 
 Interested in Artificial Intelligence, Python,
 Machine Learning and building practical applications.
-
----
 
 ---
 
