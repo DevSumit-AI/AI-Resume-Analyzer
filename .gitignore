@@ -1,5 +1,23 @@
-.venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# API keys and secrets
 .env
-*.pyc
-*.pyo
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
